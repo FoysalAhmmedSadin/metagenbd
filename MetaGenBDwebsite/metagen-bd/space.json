@@ -1,0 +1,8 @@
+{
+  "description": "A metadata generator tool for stock contributors that creates titles, descriptions and keywords for uploaded images for platforms like Adobe Stock and Shutterstock.",
+  "entry": "client/dist/index.html",
+  "name": "MetaGen BD",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "metagen-bd"
+}

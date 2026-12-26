@@ -6,7 +6,7 @@
 
 Once GitHub Pages is enabled, the project site will be available at:
 
-https://foysalahmmedsadin.github.io/metadetagenbd/
+https://foysalahmmedsadin.github.io/metagenbd/
 
 ## Features
 
